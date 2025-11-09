@@ -1,0 +1,193 @@
+@charset "utf-8";
+/*
+   Final Project CMIS 410
+   Author: Josh McNeil
+   Date: 11/10/2025
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+header, nav, main, footer {
+    display: block;
+}
+
+/* Header is Top 30% of overall page */
+
+header {
+    height: 30vh;
+    width: 100%;
+}
+
+header img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Navigation Bar is 5% height of overall page */
+
+nav {
+    height: 5vh;
+    background-color: #4169E1;
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+nav ul li a {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+    background-color: #2a4fb3;
+}
+
+nav ul li:not(:last-child)::after {
+    content: "|";
+    color: #FFD700;
+    font-weight: bold;
+    position: absolute;
+    right: 0;
+}
+
+/* Main Area is 60% height of overall page and includes background image */
+
+main {
+    height: 60vh;
+    width: 100%;
+    background-image: url('./Backgroundimage.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+main > div {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%; 
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    overflow: hidden;
+}
+
+main div h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+main div p {
+    font-size: 1.1em;
+    max-width: 600px;
+}
+
+/* Video container */
+
+div div {
+    background-color: transparent;
+    position: static;
+    padding: 0;
+}
+
+div div iframe {
+    border: none;
+}
+
+/* Footer is 5% height of overall page */
+
+footer {
+    height: 5vh;
+    background-color: #4169E1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer > div {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    max-width: 1200px;
+}
+
+footer > div > div {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #FFD700;
+}
+
+footer > div > div > a {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1em;
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 100%;
+    width: 100%;
+}
+
+footer div div a:hover {
+    color: #ffffff;
+    background-color: #2a4fb3;
+}
+
+footer div span {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+footer img {
+    width: 20px;
+    height: 20px;
+}
